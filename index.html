@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aberuagba Oluwafimihan Maikudi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER / HOME ================= -->
+<section class="header" id="home">
+    <nav>
+        <a href="#home"><img src="pic10.jpeg" alt="Logo"></a>
+
+        <div class="nav-links" id="navLinks">
+            <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+    <div class="text-box">
+        <h1>Full-Stack Developer | Frontend & Backend Specialist</h1>
+        <p>
+            I build responsive frontend interfaces and scalable backend systems.
+            I work with modern technologies to create secure, efficient and
+            user-friendly applications.
+        </p>
+        <a href="#about" class="hero-btn">Learn More</a>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+    <h1>About Me</h1>
+    <p>
+        I graduated from Babcock University with a Second Class Upper degree 
+        in Information Technology. I specialize in frontend development using 
+        HTML, CSS and JavaScript, and backend development with Python.
+        <br><br>
+        I build full-stack web applications that focus on performance,
+        usability and security. I am passionate about solving real-world
+        problems and continuously improving my technical skills.
+    </p>
+
+    <div style="margin-top:20px;">
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-tiktok"></i>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="projects" id="projects">
+    <h1>My Projects</h1>
+    <p>
+        Here are some web applications I have built using both frontend and 
+        backend technologies. These projects demonstrate my ability to 
+        design responsive interfaces and develop secure backend systems.
+    </p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="about" id="contact">
+    <h1>Contact Me</h1>
+
+    <p style="margin-bottom:20px; font-size:18px;">
+        📞 Phone: 
+        <a href="tel:07845082920" style="color:#f44336; text-decoration:none;">
+            07845082920
+        </a>
+    </p>
+
+    <p style="margin-bottom:30px;">
+        Feel free to call or send a message using the form below.
+    </p>
+
+    <form style="width:60%; margin:auto; text-align:center;">
+        <input type="text" placeholder="Your Name" required 
+        style="width:100%; padding:10px; margin:10px 0;">
+
+        <input type="email" placeholder="Your Email" required 
+        style="width:100%; padding:10px; margin:10px 0;">
+
+        <textarea placeholder="Your Message" required 
+        style="width:100%; padding:10px; margin:10px 0;"></textarea>
+
+        <button type="submit" class="hero-btn">Send Message</button>
+    </form>
+</section>
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="cta">
+    <h1>Let’s Work Together</h1>
+    <a href="#contact" class="hero-btn">CONTACT ME</a>
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>
